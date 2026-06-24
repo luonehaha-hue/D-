@@ -1,0 +1,538 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "total_lessons": 8,
+    "source": "Murphy's Essential Grammar + British Council"
+  },
+  "lessons": [
+    {
+      "lesson_id": "present_simple",
+      "title": "Present Simple Tense",
+      "title_vi": "Thì Hiện Tại Đơn",
+      "category": "Tenses",
+      "difficulty": "beginner",
+      "duration_minutes": 30,
+      "toeic_relevance": "high",
+      "structure": "S + V(s/es) + O",
+      "explanation": "Thì Hiện Tại Đơn dùng để nói về thói quen, sự thật khách quan, hoặc hành động lặp lại trong hiện tại.",
+      "time_markers": ["always", "usually", "often", "sometimes", "rarely", "never", "every day", "on Mondays"],
+      "rules": [
+        "Với he/she/it: động từ thêm -s/-es",
+        "Với I/You/We/They: động từ dạng nguyên mẫu",
+        "Thêm -es nếu động từ kết thúc bằng -ss, -sh, -ch, -x, -o"
+      ],
+      "examples": [
+        {
+          "en": "I work every day.",
+          "vi": "Tôi làm việc mỗi ngày."
+        },
+        {
+          "en": "She works at a bank.",
+          "vi": "Cô ấy làm việc ở một ngân hàng."
+        },
+        {
+          "en": "The train leaves at 8 AM.",
+          "vi": "Tàu khởi hành lúc 8 giờ sáng."
+        },
+        {
+          "en": "Water boils at 100°C.",
+          "vi": "Nước sôi ở 100°C."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "He work hard.",
+          "correct": "He works hard.",
+          "explanation": "Với he/she/it, động từ cần thêm -s"
+        },
+        {
+          "mistake": "She go to school.",
+          "correct": "She goes to school.",
+          "explanation": "Go với she phải là goes"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "ps_1",
+          "question": "She ___ (work) at a company.",
+          "options": ["work", "works", "working", "worked"],
+          "correct": 1,
+          "explanation": "She là ngôi thứ ba số ít, động từ work cần thêm -s → works"
+        },
+        {
+          "id": "ps_2",
+          "question": "They ___ (play) tennis every Sunday.",
+          "options": ["play", "plays", "playing", "played"],
+          "correct": 0,
+          "explanation": "They là số nhiều, không cần thêm -s → play"
+        },
+        {
+          "id": "ps_3",
+          "question": "The bus ___ (leave) at 7:00 AM.",
+          "options": ["leave", "leaves", "leaving", "left"],
+          "correct": 1,
+          "explanation": "The bus là ngôi thứ ba số ít → leaves"
+        },
+        {
+          "id": "ps_4",
+          "question": "My brother ___ (study) English.",
+          "options": ["study", "studies", "studying", "studied"],
+          "correct": 1,
+          "explanation": "Study kết thúc bằng -y, trước là nguyên âm → thay y thành ies → studies"
+        },
+        {
+          "id": "ps_5",
+          "question": "He ___ (watch) TV in the evening.",
+          "options": ["watch", "watches", "watching", "watched"],
+          "correct": 1,
+          "explanation": "He là ngôi thứ ba số ít → watches"
+        }
+      ]
+    },
+    {
+      "lesson_id": "present_continuous",
+      "title": "Present Continuous Tense",
+      "title_vi": "Thì Hiện Tại Tiếp Diễn",
+      "category": "Tenses",
+      "difficulty": "beginner",
+      "duration_minutes": 30,
+      "toeic_relevance": "high",
+      "structure": "S + am/is/are + V-ing",
+      "explanation": "Thì Hiện Tại Tiếp Diễn dùng để nói về hành động đang xảy ra ngay lúc nói, hoặc hành động tạm thời trong hiện tại.",
+      "time_markers": ["now", "at the moment", "currently", "right now", "this week/month/year"],
+      "rules": [
+        "am với I",
+        "is với he/she/it",
+        "are với you/we/they",
+        "Thêm -ing cho động từ: V-ing (working, studying)"
+      ],
+      "examples": [
+        {
+          "en": "I am working on a project.",
+          "vi": "Tôi đang làm một dự án."
+        },
+        {
+          "en": "She is speaking on the phone.",
+          "vi": "Cô ấy đang nói điện thoại."
+        },
+        {
+          "en": "They are having a meeting.",
+          "vi": "Họ đang có cuộc họp."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "I working now.",
+          "correct": "I am working now.",
+          "explanation": "Cần động từ to be (am/is/are) trước V-ing"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "pc_1",
+          "question": "She ___ (talk) on the phone right now.",
+          "options": ["talk", "talks", "is talking", "talking"],
+          "correct": 2,
+          "explanation": "Hành động đang xảy ra ngay bây giờ → Present Continuous: She is talking"
+        },
+        {
+          "id": "pc_2",
+          "question": "We ___ (have) lunch at the moment.",
+          "options": ["have", "has", "are having", "having"],
+          "correct": 2,
+          "explanation": "We + hành động hiện tại → are having"
+        },
+        {
+          "id": "pc_3",
+          "question": "___ (you) busy at the moment?",
+          "options": ["Do you", "Are you", "You are", "Do"],
+          "correct": 1,
+          "explanation": "Hỏi về tình trạng hiện tại → Are you busy?"
+        }
+      ]
+    },
+    {
+      "lesson_id": "past_simple",
+      "title": "Past Simple Tense",
+      "title_vi": "Thì Quá Khứ Đơn",
+      "category": "Tenses",
+      "difficulty": "beginner",
+      "duration_minutes": 30,
+      "toeic_relevance": "high",
+      "structure": "S + V2 (past form) + O",
+      "explanation": "Thì Quá Khứ Đơn dùng để nói về hành động đã xảy ra và kết thúc trong quá khứ.",
+      "time_markers": ["yesterday", "last week/month/year", "ago", "in 2010", "when I was young"],
+      "rules": [
+        "Động từ thường: thêm -ed (worked, studied)",
+        "Động từ bất quy tắc: học thuộc (go→went, see→saw, eat→ate)"
+      ],
+      "examples": [
+        {
+          "en": "I worked late yesterday.",
+          "vi": "Tôi làm việc muộn hôm qua."
+        },
+        {
+          "en": "She met her boss last Monday.",
+          "vi": "Cô ấy gặp sếp vào thứ Hai tuần trước."
+        },
+        {
+          "en": "They traveled to Tokyo in 2020.",
+          "vi": "Họ đã đi du lịch Tokyo năm 2020."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "I goed to school.",
+          "correct": "I went to school.",
+          "explanation": "Go là động từ bất quy tắc: go → went"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "pasts_1",
+          "question": "She ___ (meet) her colleague yesterday.",
+          "options": ["meet", "meets", "met", "meeting"],
+          "correct": 2,
+          "explanation": "Yesterday → quá khứ. Meet (bất quy tắc) → met"
+        },
+        {
+          "id": "pasts_2",
+          "question": "They ___ (arrive) at 9 AM.",
+          "options": ["arrive", "arrived", "arriving", "arrives"],
+          "correct": 1,
+          "explanation": "Hành động trong quá khứ → arrived"
+        },
+        {
+          "id": "pasts_3",
+          "question": "I ___ (see) that movie last week.",
+          "options": ["see", "saw", "seen", "seeing"],
+          "correct": 1,
+          "explanation": "See (bất quy tắc) → saw. Last week = quá khứ"
+        }
+      ]
+    },
+    {
+      "lesson_id": "future_will",
+      "title": "Future Simple (will)",
+      "title_vi": "Thì Tương Lai Đơn (will)",
+      "category": "Tenses",
+      "difficulty": "beginner",
+      "duration_minutes": 30,
+      "toeic_relevance": "high",
+      "structure": "S + will + V (base form)",
+      "explanation": "Thì Tương Lai với will dùng để nói về dự đoán, quyết định tức thời, hoặc lời hứa.",
+      "time_markers": ["tomorrow", "next week/month/year", "in the future", "soon"],
+      "rules": [
+        "Will với mọi chủ ngữ (I will, he will, they will)",
+        "Động từ dạng nguyên mẫu sau will",
+        "Không dùng will với kế hoạch đã định trước (dùng going to)"
+      ],
+      "examples": [
+        {
+          "en": "I will send the email tomorrow.",
+          "vi": "Tôi sẽ gửi email vào ngày mai."
+        },
+        {
+          "en": "She will probably be late.",
+          "vi": "Cô ấy có thể sẽ đến muộn."
+        },
+        {
+          "en": "Will you help me?",
+          "vi": "Bạn có thể giúp tôi không?"
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "I will to go.",
+          "correct": "I will go.",
+          "explanation": "Sau will là động từ nguyên mẫu, không có to"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "fut_1",
+          "question": "I ___ (send) the report tomorrow.",
+          "options": ["send", "will send", "sending", "sent"],
+          "correct": 1,
+          "explanation": "Tomorrow → tương lai. S + will + V → will send"
+        },
+        {
+          "id": "fut_2",
+          "question": "___ you ___ (help) me with this?",
+          "options": ["Will, help", "Do, help", "Are, helping", "Will, to help"],
+          "correct": 0,
+          "explanation": "Câu hỏi với will: Will you help?"
+        },
+        {
+          "id": "fut_3",
+          "question": "They ___ (not arrive) on time.",
+          "options": ["will not arrive", "don't arrive", "arriving", "arrived"],
+          "correct": 0,
+          "explanation": "Phủ định tương lai: will not (won't) + V"
+        }
+      ]
+    },
+    {
+      "lesson_id": "subject_verb_agreement",
+      "title": "Subject-Verb Agreement",
+      "title_vi": "Sự Hòa Nhất Chủ Ngữ - Động Từ",
+      "category": "Grammar",
+      "difficulty": "beginner",
+      "duration_minutes": 30,
+      "toeic_relevance": "high",
+      "structure": "Chủ ngữ số ít + động từ số ít / Chủ ngữ số nhiều + động từ số nhiều",
+      "explanation": "Động từ phải cùng số với chủ ngữ. Đây là quy tắc cơ bản trong tiếng Anh.",
+      "rules": [
+        "I/You/We/They: động từ nguyên mẫu (work, play, study)",
+        "He/She/It: động từ thêm -s/-es (works, plays, studies)",
+        "Chủ ngữ phức: lấy danh từ chính (The manager, not the employees, is here)",
+        "Collective nouns: đôi khi số ít, đôi khi số nhiều (the team is/are)"
+      ],
+      "examples": [
+        {
+          "en": "The employee works hard.",
+          "vi": "Nhân viên làm việc chăm chỉ."
+        },
+        {
+          "en": "The employees work hard.",
+          "vi": "Các nhân viên làm việc chăm chỉ."
+        },
+        {
+          "en": "The manager, along with his assistants, is here.",
+          "vi": "Giám đốc, cùng với các trợ lý, đang ở đây."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "The team are winning.",
+          "correct": "The team is winning.",
+          "explanation": "Team là collective noun, coi như một đơn vị → is"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "sva_1",
+          "question": "The manager ___ (work) late every day.",
+          "options": ["work", "works", "working", "worked"],
+          "correct": 1,
+          "explanation": "The manager (số ít) → works"
+        },
+        {
+          "id": "sva_2",
+          "question": "The employees ___ (arrive) at 9 AM.",
+          "options": ["arrives", "arrive", "arriving", "arrived"],
+          "correct": 1,
+          "explanation": "Employees (số nhiều) → arrive"
+        },
+        {
+          "id": "sva_3",
+          "question": "Everyone ___ (have) a ticket.",
+          "options": ["have", "has", "having", "had"],
+          "correct": 1,
+          "explanation": "Everyone (indefinite pronoun) coi như số ít → has"
+        }
+      ]
+    },
+    {
+      "lesson_id": "prepositions_time_place",
+      "title": "Prepositions of Time & Place",
+      "title_vi": "Giới Từ Thời Gian & Địa Điểm",
+      "category": "Grammar",
+      "difficulty": "beginner",
+      "duration_minutes": 30,
+      "toeic_relevance": "high",
+      "structure": "at / in / on / to / from / for",
+      "explanation": "Các giới từ thường gặp trong tiếng Anh, đặc biệt quan trọng cho TOEIC.",
+      "time_rules": {
+        "at": "giờ cụ thể (at 9:00, at noon, at night)",
+        "in": "tháng/năm/mùa (in June, in 2024, in summer)",
+        "on": "ngày/thứ (on Monday, on June 15, on my birthday)"
+      },
+      "place_rules": {
+        "in": "thành phố/quốc gia (in Hanoi, in Vietnam)",
+        "at": "địa điểm cụ thể (at the office, at the station)",
+        "on": "bề mặt/đường (on the table, on Main Street)"
+      },
+      "examples": [
+        {
+          "en": "The meeting is at 3:00 PM.",
+          "vi": "Cuộc họp lúc 3 giờ chiều."
+        },
+        {
+          "en": "We have a conference in June.",
+          "vi": "Chúng tôi có hội nghị vào tháng Sáu."
+        },
+        {
+          "en": "The training is on Monday.",
+          "vi": "Đào tạo vào thứ Hai."
+        },
+        {
+          "en": "She works at the downtown office.",
+          "vi": "Cô ấy làm việc ở văn phòng trung tâm."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "in Monday",
+          "correct": "on Monday",
+          "explanation": "Dùng on với thứ/n ngày cụ thể"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "prep_1",
+          "question": "The meeting is ___ Monday.",
+          "options": ["at", "in", "on", "for"],
+          "correct": 2,
+          "explanation": "Thứ/n ngày cụ thể → on Monday"
+        },
+        {
+          "id": "prep_2",
+          "question": "She works ___ the New York office.",
+          "options": ["in", "at", "on", "for"],
+          "correct": 1,
+          "explanation": "Địa điểm cụ thể (văn phòng) → at"
+        },
+        {
+          "id": "prep_3",
+          "question": "The deadline is ___ June 30th.",
+          "options": ["at", "in", "on", "for"],
+          "correct": 2,
+          "explanation": "Ngày cụ thể → on June 30th"
+        }
+      ]
+    },
+    {
+      "lesson_id": "conjunctions",
+      "title": "Conjunctions",
+      "title_vi": "Liên Từ",
+      "category": "Grammar",
+      "difficulty": "intermediate",
+      "duration_minutes": 30,
+      "toeic_relevance": "high",
+      "structure": "and / but / or / so / because / although",
+      "explanation": "Liên từ dùng để nối từ, cụm từ hoặc mệnh đề với nhau.",
+      "types": {
+        "and": "thêm thông tin (A and B)",
+        "but": "trái ngược (A but B)",
+        "or": "lựa chọn (A or B)",
+        "so": "kết quả (A so B)",
+        "because": "lý do (A because B)",
+        "although": "trái ngược trong mệnh đề (Although A, B)"
+      },
+      "examples": [
+        {
+          "en": "He is smart and hardworking.",
+          "vi": "Anh ấy thông minh và chăm chỉ."
+        },
+        {
+          "en": "She wants the job but she is not qualified.",
+          "vi": "Cô ấy muốn công việc nhưng không đủ điều kiện."
+        },
+        {
+          "en": "We can meet on Monday or Tuesday.",
+          "vi": "Chúng tôi có thể gặp vào thứ Hai hoặc thứ Ba."
+        },
+        {
+          "en": "It rained so we canceled the meeting.",
+          "vi": "Trời mưa nên chúng tôi hủy cuộc họp."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "He is tired because he works hard.",
+          "explanation": "This is actually correct. Common mistake is using 'so' and 'because' together: 'He is tired so because...' (WRONG)"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "conj_1",
+          "question": "She is skilled ___ experienced.",
+          "options": ["and", "but", "or", "so"],
+          "correct": 0,
+          "explanation": "Thêm thông tin tương tự → and"
+        },
+        {
+          "id": "conj_2",
+          "question": "He tried hard, ___ he failed.",
+          "options": ["and", "but", "or", "so"],
+          "correct": 1,
+          "explanation": "Mâu thuẫn → but"
+        },
+        {
+          "id": "conj_3",
+          "question": "We need to decide ___ Monday ___ Tuesday.",
+          "options": ["and, and", "but, but", "or, or", "so, so"],
+          "correct": 2,
+          "explanation": "Lựa chọn → or...or"
+        }
+      ]
+    },
+    {
+      "lesson_id": "passive_voice",
+      "title": "Passive Voice",
+      "title_vi": "Thể Bị Động",
+      "category": "Grammar",
+      "difficulty": "intermediate",
+      "duration_minutes": 45,
+      "toeic_relevance": "very_high",
+      "structure": "S + be (am/is/are/was/were) + V3 (past participle) + (by + agent)",
+      "explanation": "Thể bị động dùng khi chủ ngữ là object của hành động. Rất phổ biến trong văn phong trang trọng, báo cáo, hướng dẫn (TOEIC).",
+      "formation": {
+        "present_simple": "S + am/is/are + V3 (The report is written every month)",
+        "past_simple": "S + was/were + V3 (The meeting was held yesterday)",
+        "future_simple": "S + will be + V3 (The project will be completed next week)",
+        "present_perfect": "S + has/have been + V3 (The email has been sent)"
+      },
+      "examples": [
+        {
+          "en": "The contract was signed yesterday.",
+          "vi": "Hợp đồng được ký vào hôm qua."
+        },
+        {
+          "en": "Emails are sent daily.",
+          "vi": "Email được gửi hàng ngày."
+        },
+        {
+          "en": "The meeting will be held next week.",
+          "vi": "Cuộc họp sẽ được tổ chức vào tuần sau."
+        }
+      ],
+      "common_mistakes": [
+        {
+          "mistake": "The report was wrote.",
+          "correct": "The report was written.",
+          "explanation": "Sau was/were phải là V3 (past participle), không phải past simple"
+        }
+      ],
+      "quiz": [
+        {
+          "id": "pass_1",
+          "question": "The meeting ___ (hold) yesterday.",
+          "options": ["hold", "holds", "was held", "held"],
+          "correct": 2,
+          "explanation": "Yesterday (quá khứ) + bị động → was/were + V3 → was held"
+        },
+        {
+          "id": "pass_2",
+          "question": "The emails ___ (send) automatically.",
+          "options": ["send", "sends", "are sent", "sent"],
+          "correct": 2,
+          "explanation": "Hành động thường xuyên + bị động → are sent"
+        },
+        {
+          "id": "pass_3",
+          "question": "Change the sentence to passive: 'The manager wrote the report.'",
+          "options": [
+            "The manager wrote the report.",
+            "The report was written by the manager.",
+            "The report wrote the manager.",
+            "The report was wrote by the manager."
+          ],
+          "correct": 1,
+          "explanation": "Object (the report) → subject, was + V3 (written) + by + agent (the manager)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+/* Flashcard Component Styles */
+.flashcard-wrapper {
+    margin: 0 auto;
+}
+
+.flashcard-counter {
+    text-align: center;
+    margin-bottom: 1rem;
+    color: var(--gray-600);
+    font-size: 0.875rem;
+}
+
+.flashcard-container {
+    perspective: 1000px;
+    margin-bottom: 1.5rem;
+}
+
+.flashcard-inner {
+    position: relative;
+    width: 100%;
+    height: 320px;
+    transition: transform 0.6s;
+    transform-style: preserve-3d;
+    cursor: pointer;
+}
+
+.flashcard-front,
+.flashcard-back {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    backface-visibility: hidden;
+    border-radius: 1rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+.flashcard-front {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+}
+
+.flashcard-word {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.flashcard-pronunciation {
+    font-size: 1.25rem;
+    opacity: 0.8;
+    margin-bottom: 1rem;
+    font-family: monospace;
+}
+
+.flashcard-pos {
+    font-size: 0.875rem;
+    background: rgba(255,255,255,0.2);
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    margin-bottom: 1rem;
+}
+
+.flashcard-back {
+    background: white;
+    transform: rotateY(180deg);
+}
+
+.flashcard-meaning-en {
+    font-size: 1.75rem;
+    font-weight: 600;
+    color: var(--gray-800);
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.flashcard-meaning-vi {
+    font-size: 1.25rem;
+    color: var(--primary);
+    margin-bottom: 1rem;
+    text-align: center;
+}
+
+.flashcard-example-en {
+    font-size: 1rem;
+    font-style: italic;
+    color: var(--gray-500);
+    margin-bottom: 0.5rem;
+    text-align: center;
+}
+
+.flashcard-example-vi {
+    font-size: 0.875rem;
+    color: var(--gray-400);
+    text-align: center;
+}
+
+.flashcard-controls {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+@media (max-width: 768px) {
+    .flashcard-inner {
+        height: 280px;
+    }
+
+    .flashcard-word {
+        font-size: 2rem;
+    }
+
+    .flashcard-meaning-en {
+        font-size: 1.5rem;
+    }
+}

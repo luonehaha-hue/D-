@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Học tiếng Anh TOEIC - Trang web luyện thi TOEIC Placement Test PTIT">
+    <title>TOEIC Prep - Học Tiếng Anh Chuyên Sâu</title>
+    <link rel="stylesheet" href="css/main.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav">
+            <div class="logo" onclick="router.navigate('home')">
+                <span class="logo-icon">📚</span>
+                <span class="logo-text">TOEIC Prep</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" data-page="home" class="nav-link active">Trang Chủ</a></li>
+                <li><a href="#vocabulary" data-page="vocabulary" class="nav-link">Từ Vựng</a></li>
+                <li><a href="#grammar" data-page="grammar" class="nav-link">Ngữ Pháp</a></li>
+                <li><a href="#listening" data-page="listening" class="nav-link">Nghe</a></li>
+                <li><a href="#reading" data-page="reading" class="nav-link">Đọc</a></li>
+                <li><a href="#practice" data-page="practice" class="nav-link">Thi Thử</a></li>
+                <li><a href="#progress" data-page="progress" class="nav-link">Tiến Độ</a></li>
+            </ul>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <a href="#home" data-page="home" class="mobile-link">Trang Chủ</a>
+        <a href="#vocabulary" data-page="vocabulary" class="mobile-link">Từ Vựng</a>
+        <a href="#grammar" data-page="grammar" class="mobile-link">Ngữ Pháp</a>
+        <a href="#listening" data-page="listening" class="mobile-link">Nghe</a>
+        <a href="#reading" data-page="reading" class="mobile-link">Đọc</a>
+        <a href="#practice" data-page="practice" class="mobile-link">Thi Thử</a>
+        <a href="#progress" data-page="progress" class="mobile-link">Tiến Độ</a>
+    </div>
+
+    <!-- Main Content Container -->
+    <main class="main-content" id="mainContent">
+        <!-- Pages will be dynamically loaded here -->
+        <div class="page-loading" id="pageLoading">
+            <div class="spinner"></div>
+            <p>Đang tải...</p>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 TOEIC Prep - Học Tiếng Anh Hiệu Quả</p>
+            <p class="footer-note">Lộ trình từ cơ bản đến nâng cao - Mục tiêu: 350-450+ TOEIC</p>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast" id="toast"></div>
+
+    <!-- Scripts -->
+    <script src="js/storage.js"></script>
+    <script src="js/router.js"></script>
+    <script src="js/components/progress-bar.js"></script>
+    <script src="js/components/flashcard.js"></script>
+    <script src="js/components/audio-player.js"></script>
+    <script src="js/components/timer.js"></script>
+    <script src="js/utils/quiz-utils.js"></script>
+    <script src="js/pages/home.js"></script>
+    <script src="js/pages/vocabulary.js"></script>
+    <script src="js/pages/grammar.js"></script>
+    <script src="js/pages/listening.js"></script>
+    <script src="js/pages/reading.js"></script>
+    <script src="js/pages/practice.js"></script>
+    <script src="js/pages/progress.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>

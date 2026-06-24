@@ -1,0 +1,1082 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "total_questions": 50,
+    "source": "ETS TOEIC Practice + Breaking News English"
+  },
+  "questions": [
+    {
+      "id": "r5_001",
+      "part": 5,
+      "passage": "The new employee ___ to the marketing department yesterday.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "transfer", "correct": false },
+            { "text": "transfers", "correct": false },
+            { "text": "was transferred", "correct": true },
+            { "text": "transferring", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The new employee was transferred to the marketing department yesterday.",
+      "correct_answer": 2,
+      "explanation": "Hành động 'chuyển chỗ làm' đã xảy ra trong quá khứ (yesterday) và chủ ngữ 'employee' là object → Dùng bị động Past Simple: was transferred",
+      "difficulty": "medium",
+      "grammar_point": "passive_voice_past",
+      "vocabulary": ["employee", "department", "transfer"]
+    },
+    {
+      "id": "r5_002",
+      "part": 5,
+      "passage": "___ meeting has been scheduled for 2:00 PM.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "A", "correct": false },
+            { "text": "An", "correct": false },
+            { "text": "The", "correct": true },
+            { "text": "No article", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The meeting has been scheduled for 2:00 PM.",
+      "correct_answer": 2,
+      "explanation": "Meeting là danh từ xác định (cuộc họp đã được đề cập hoặc duy nhất) → dùng 'the'",
+      "difficulty": "easy",
+      "grammar_point": "articles",
+      "vocabulary": ["meeting", "scheduled"]
+    },
+    {
+      "id": "r5_003",
+      "part": 5,
+      "passage": "She works ___ a senior manager at the company.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "in", "correct": false },
+            { "text": "on", "correct": false },
+            { "text": "at", "correct": false },
+            { "text": "as", "correct": true }
+          ]
+        }
+      ],
+      "full_passage": "She works as a senior manager at the company.",
+      "correct_answer": 3,
+      "explanation": "Work as + chức danh/nghề nghiệp → làm vai trò là...",
+      "difficulty": "easy",
+      "grammar_point": "prepositions",
+      "vocabulary": ["senior manager", "company"]
+    },
+    {
+      "id": "r5_004",
+      "part": 5,
+      "passage": "We need to ___ the budget before Friday.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "discuss", "correct": true },
+            { "text": "discusses", "correct": false },
+            { "text": "discussing", "correct": false },
+            { "text": "discussed", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "We need to discuss the budget before Friday.",
+      "correct_answer": 0,
+      "explanation": "Need to + V (động từ nguyên mẫu) → need to discuss",
+      "difficulty": "easy",
+      "grammar_point": "infinitive",
+      "vocabulary": ["budget", "discuss"]
+    },
+    {
+      "id": "r5_005",
+      "part": 5,
+      "passage": "The project manager ___ responsible for the delay.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "is", "correct": true },
+            { "text": "are", "correct": false },
+            { "text": "was", "correct": false },
+            { "text": "were", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The project manager is responsible for the delay.",
+      "correct_answer": 0,
+      "explanation": "The project manager (số ít) → is",
+      "difficulty": "easy",
+      "grammar_point": "subject_verb_agreement",
+      "vocabulary": ["project manager", "responsible", "delay"]
+    },
+    {
+      "id": "r5_006",
+      "part": 5,
+      "passage": "All employees must ___ their reports by the deadline.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "submit", "correct": true },
+            { "text": "submits", "correct": false },
+            { "text": "submitting", "correct": false },
+            { "text": "submitted", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "All employees must submit their reports by the deadline.",
+      "correct_answer": 0,
+      "explanation": "Must + động từ nguyên mẫu → must submit",
+      "difficulty": "easy",
+      "grammar_point": "modal_verbs",
+      "vocabulary": ["employees", "submit", "reports", "deadline"]
+    },
+    {
+      "id": "r5_007",
+      "part": 5,
+      "passage": "The conference will be ___ in the main hall.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "hold", "correct": false },
+            { "text": "holding", "correct": false },
+            { "text": "held", "correct": true },
+            { "text": "holds", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The conference will be held in the main hall.",
+      "correct_answer": 2,
+      "explanation": "Will be + V3 (bị động tương lai) → will be held",
+      "difficulty": "medium",
+      "grammar_point": "passive_voice_future",
+      "vocabulary": ["conference", "main hall"]
+    },
+    {
+      "id": "r5_008",
+      "part": 5,
+      "passage": "___ new software has improved productivity significantly.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "A", "correct": false },
+            { "text": "An", "correct": false },
+            { "text": "The", "correct": true },
+            { "text": "No article", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The new software has improved productivity significantly.",
+      "correct_answer": 2,
+      "explanation": "New software được xác định (đã được nhắc đến hoặc duy nhất) → the",
+      "difficulty": "easy",
+      "grammar_point": "articles",
+      "vocabulary": ["software", "productivity"]
+    },
+    {
+      "id": "r5_009",
+      "part": 5,
+      "passage": "She is ___ expert in financial management.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "a", "correct": false },
+            { "text": "an", "correct": true },
+            { "text": "the", "correct": false },
+            { "text": "no article", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "She is an expert in financial management.",
+      "correct_answer": 1,
+      "explanation": "Expert bắt đầu bằng âm nguyên, dùng 'an'",
+      "difficulty": "easy",
+      "grammar_point": "articles",
+      "vocabulary": ["expert", "financial management"]
+    },
+    {
+      "id": "r5_010",
+      "part": 5,
+      "passage": "I ___ the email as soon as I arrived at the office.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "send", "correct": false },
+            { "text": "sent", "correct": true },
+            { "text": "was sending", "correct": false },
+            { "text": "have sent", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "I sent the email as soon as I arrived at the office.",
+      "correct_answer": 1,
+      "explanation": "Hành động xảy ra và kết thúc trong quá khứ (arrived) → past simple: sent",
+      "difficulty": "medium",
+      "grammar_point": "past_simple",
+      "vocabulary": ["email", "arrived", "office"]
+    },
+    {
+      "id": "r5_011",
+      "part": 5,
+      "passage": "The manager ___ his team about the new policy.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "inform", "correct": false },
+            { "text": "informs", "correct": false },
+            { "text": "informed", "correct": true },
+            { "text": "informing", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The manager informed his team about the new policy.",
+      "correct_answer": 2,
+      "explanation": "Câu ở quá khứ (context), động từ bất quy tắc: inform → informed",
+      "difficulty": "medium",
+      "grammar_point": "past_simple",
+      "vocabulary": ["manager", "informed", "policy"]
+    },
+    {
+      "id": "r5_012",
+      "part": 5,
+      "passage": "___ documents are confidential and should not be shared.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "This", "correct": false },
+            { "text": "These", "correct": true },
+            { "text": "That", "correct": false },
+            { "text": "Those", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "These documents are confidential and should not be shared.",
+      "correct_answer": 1,
+      "explanation": "Documents (số nhiều) → These",
+      "difficulty": "easy",
+      "grammar_point": "demonstratives",
+      "vocabulary": ["documents", "confidential"]
+    },
+    {
+      "id": "r5_013",
+      "part": 5,
+      "passage": "The meeting will start ___ 9:00 AM sharp.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "in", "correct": false },
+            { "text": "on", "correct": false },
+            { "text": "at", "correct": true },
+            { "text": "for", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The meeting will start at 9:00 AM sharp.",
+      "correct_answer": 2,
+      "explanation": "Giờ cụ thể (9:00 AM) → at",
+      "difficulty": "easy",
+      "grammar_point": "prepositions_time",
+      "vocabulary": ["meeting", "sharp"]
+    },
+    {
+      "id": "r5_014",
+      "part": 5,
+      "passage": "Our office is located ___ the 15th floor.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "in", "correct": false },
+            { "text": "on", "correct": true },
+            { "text": "at", "correct": false },
+            { "text": "by", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "Our office is located on the 15th floor.",
+      "correct_answer": 1,
+      "explanation": "Tầng (floor) → on",
+      "difficulty": "easy",
+      "grammar_point": "prepositions_place",
+      "vocabulary": ["office", "floor"]
+    },
+    {
+      "id": "r5_015",
+      "part": 5,
+      "passage": "The company ___ over 500 employees worldwide.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "employ", "correct": false },
+            { "text": "employs", "correct": true },
+            { "text": "employed", "correct": false },
+            { "text": "employing", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The company employs over 500 employees worldwide.",
+      "correct_answer": 1,
+      "explanation": "The company (số ít) + hiện tại đơn → employs",
+      "difficulty": "easy",
+      "grammar_point": "subject_verb_agreement",
+      "vocabulary": ["company", "employees", "worldwide"]
+    },
+    {
+      "id": "r5_016",
+      "part": 5,
+      "passage": "We ___ the contract if the terms are acceptable.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "sign", "correct": false },
+            { "text": "will sign", "correct": true },
+            { "text": "signed", "correct": false },
+            { "text": "have signed", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "We will sign the contract if the terms are acceptable.",
+      "correct_answer": 1,
+      "explanation": "Tương lai với will (dự đoán/quyết định) → will sign",
+      "difficulty": "medium",
+      "grammar_point": "future_will",
+      "vocabulary": ["sign", "contract", "terms"]
+    },
+    {
+      "id": "r5_017",
+      "part": 5,
+      "passage": "The report was ___ by the accounting department.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "prepare", "correct": false },
+            { "text": "prepares", "correct": false },
+            { "text": "prepared", "correct": true },
+            { "text": "preparing", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The report was prepared by the accounting department.",
+      "correct_answer": 2,
+      "explanation": "Was + V3 (bị động quá khứ) → was prepared",
+      "difficulty": "medium",
+      "grammar_point": "passive_voice_past",
+      "vocabulary": ["report", "prepared", "accounting department"]
+    },
+    {
+      "id": "r5_018",
+      "part": 5,
+      "passage": "He is ___ busiest person I know.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "a", "correct": false },
+            { "text": "an", "correct": false },
+            { "text": "the", "correct": true },
+            { "text": "no article", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "He is the busiest person I know.",
+      "correct_answer": 2,
+      "explanation": "Superlative (busiest) → dùng 'the'",
+      "difficulty": "medium",
+      "grammar_point": "articles_superlative",
+      "vocabulary": ["busiest", "person"]
+    },
+    {
+      "id": "r5_019",
+      "part": 5,
+      "passage": "She has ___ lot of experience in international business.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "a", "correct": true },
+            { "text": "an", "correct": false },
+            { "text": "the", "correct": false },
+            { "text": "no article", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "She has a lot of experience in international business.",
+      "correct_answer": 0,
+      "explanation": "A lot of + danh từ không đếm được",
+      "difficulty": "easy",
+      "grammar_point": "quantifiers",
+      "vocabulary": ["experience", "international business"]
+    },
+    {
+      "id": "r5_020",
+      "part": 5,
+      "passage": "The meeting lasted ___ two hours.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "for", "correct": true },
+            { "text": "since", "correct": false },
+            { "text": "during", "correct": false },
+            { "text": "in", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The meeting lasted for two hours.",
+      "correct_answer": 0,
+      "explanation": "Thời gian kéo dài → for + thời gian",
+      "difficulty": "easy",
+      "grammar_point": "prepositions_time",
+      "vocabulary": ["meeting", "lasted"]
+    },
+    {
+      "id": "r6_001",
+      "part": 6,
+      "type": "text_completion",
+      "passage": "Dear Mr. Johnson,\n\nI am writing ___ you about the upcoming conference. The event ___ on June 15th at the Grand Hotel. All speakers ___ confirmed their attendance.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "to", "correct": true },
+            { "text": "for", "correct": false },
+            { "text": "with", "correct": false },
+            { "text": "by", "correct": false }
+          ]
+        },
+        {
+          "position": 2,
+          "options": [
+            { "text": "will hold", "correct": false },
+            { "text": "is held", "correct": true },
+            { "text": "held", "correct": false },
+            { "text": "holds", "correct": false }
+          ]
+        },
+        {
+          "position": 3,
+          "options": [
+            { "text": "has", "correct": true },
+            { "text": "have", "correct": false },
+            { "text": "had", "correct": false },
+            { "text": "having", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "Dear Mr. Johnson,\n\nI am writing to you about the upcoming conference. The event is held on June 15th at the Grand Hotel. All speakers have confirmed their attendance.",
+      "correct_answer": [0, 1, 0],
+      "explanation": "1. 'write to someone' 2. Event được tổ chức (bị động) 3. 'All speakers' là số nhiều → have",
+      "difficulty": "medium",
+      "context": "Business letter"
+    },
+    {
+      "id": "r6_002",
+      "part": 6,
+      "type": "text_completion",
+      "passage": "The new product ___ successfully last month. It ___ very well in the market ___ strong demand from customers.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "launch", "correct": false },
+            { "text": "launched", "correct": false },
+            { "text": "was launched", "correct": true },
+            { "text": "is launched", "correct": false }
+          ]
+        },
+        {
+          "position": 2,
+          "options": [
+            { "text": "sell", "correct": false },
+            { "text": "sells", "correct": true },
+            { "text": "sold", "correct": false },
+            { "text": "is sold", "correct": false }
+          ]
+        },
+        {
+          "position": 3,
+          "options": [
+            { "text": "because of", "correct": true },
+            { "text": "because", "correct": false },
+            { "text": "so", "correct": false },
+            { "text": "but", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The new product was launched successfully last month. It sells very well in the market because of strong demand from customers.",
+      "correct_answer": [2, 1, 0],
+      "explanation": "1. Quá khứ bị động → was launched 2. Product sells (hiện tại đơn, thói quen) 3. Because of + noun (because + clause)",
+      "difficulty": "medium",
+      "context": "Business news"
+    },
+    {
+      "id": "r6_003",
+      "part": 6,
+      "type": "text_completion",
+      "passage": "All employees ___ attend the training session. The meeting ___ at 2 PM in the main conference room. Please ___ your questions before Friday.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "have to", "correct": true },
+            { "text": "has to", "correct": false },
+            { "text": "had to", "correct": false },
+            { "text": "must to", "correct": false }
+          ]
+        },
+        {
+          "position": 2,
+          "options": [
+            { "text": "is", "correct": false },
+            { "text": "are", "correct": true },
+            { "text": "was", "correct": false },
+            { "text": "were", "correct": false }
+          ]
+        },
+        {
+          "position": 3,
+          "options": [
+            { "text": "send", "correct": true },
+            { "text": "sends", "correct": false },
+            { "text": "sending", "correct": false },
+            { "text": "sent", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "All employees have to attend the training session. The meeting is at 2 PM in the main conference room. Please send your questions before Friday.",
+      "correct_answer": [0, 1, 0],
+      "explanation": "1. All employees (số nhiều) → have to 2. The meeting (số ít) → is 3. Please + động từ nguyên mẫu → send",
+      "difficulty": "easy",
+      "context": "Internal memo"
+    },
+    {
+      "id": "r6_004",
+      "part": 6,
+      "type": "text_completion",
+      "passage": "Our company ___ a new computer system. The old system ___ problems for several months. We ___ it last week.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "install", "correct": false },
+            { "text": "installs", "correct": false },
+            { "text": "installed", "correct": false },
+            { "text": "has installed", "correct": true }
+          ]
+        },
+        {
+          "position": 2,
+          "options": [
+            { "text": "have", "correct": false },
+            { "text": "has", "correct": false },
+            { "text": "had", "correct": true },
+            { "text": "having", "correct": false }
+          ]
+        },
+        {
+          "position": 3,
+          "options": [
+            { "text": "replace", "correct": false },
+            { "text": "replaces", "correct": false },
+            { "text": "replaced", "correct": true },
+            { "text": "has replaced", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "Our company has installed a new computer system. The old system had problems for several months. We replaced it last week.",
+      "correct_answer": [3, 2, 2],
+      "explanation": "1. Hành động mới xảy ra (vừa mới) → Present Perfect 2. Quá khứ (for several months trước) → Past Simple 3. Last week → Past Simple",
+      "difficulty": "hard",
+      "context": "IT announcement"
+    },
+    {
+      "id": "r6_005",
+      "part": 6,
+      "type": "text_completion",
+      "passage": "The manager asked the secretary ___ the meeting. However, the secretary ___ the invitation until it was too late.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "cancel", "correct": false },
+            { "text": "cancels", "correct": false },
+            { "text": "to cancel", "correct": true },
+            { "text": "canceling", "correct": false }
+          ]
+        },
+        {
+          "position": 2,
+          "options": [
+            { "text": "not receive", "correct": false },
+            { "text": "did not receive", "correct": true },
+            { "text": "does not receive", "correct": false },
+            { "text": "will not receive", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The manager asked the secretary to cancel the meeting. However, the secretary did not receive the invitation until it was too late.",
+      "correct_answer": [2, 1],
+      "explanation": "1. Ask someone to do something 2. Past Simple (quá khứ) → did not receive",
+      "difficulty": "medium",
+      "context": "Office situation"
+    },
+    {
+      "id": "r5_031",
+      "part": 5,
+      "passage": "The budget ___ next month by the finance committee.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "review", "correct": false },
+            { "text": "reviews", "correct": false },
+            { "text": "is reviewed", "correct": true },
+            { "text": "reviewing", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The budget will be reviewed next month by the finance committee.",
+      "correct_answer": 2,
+      "explanation": "Next month (tương lai) + bị động → will be reviewed",
+      "difficulty": "medium",
+      "grammar_point": "passive_voice_future",
+      "vocabulary": ["budget", "review", "finance committee"]
+    },
+    {
+      "id": "r5_032",
+      "part": 5,
+      "passage": "Neither the printer nor the computer ___ working properly.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "is", "correct": true },
+            { "text": "are", "correct": false },
+            { "text": "was", "correct": false },
+            { "text": "were", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "Neither the printer nor the computer is working properly.",
+      "correct_answer": 0,
+      "explanation": "Neither...nor: lấy chủ ngữ gần nhất (computer - số ít) → is",
+      "difficulty": "hard",
+      "grammar_point": "subject_verb_agreement_correlative",
+      "vocabulary": ["printer", "computer", "working"]
+    },
+    {
+      "id": "r5_033",
+      "part": 5,
+      "passage": "I'll call you ___ I arrive at the airport.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "when", "correct": true },
+            { "text": "while", "correct": false },
+            { "text": "before", "correct": false },
+            { "text": "after", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "I'll call you when I arrive at the airport.",
+      "correct_answer": 0,
+      "explanation": "When + mệnh đề chỉ thời gian (I arrive)",
+      "difficulty": "medium",
+      "grammar_point": "conjunctions_time",
+      "vocabulary": ["call", "arrive", "airport"]
+    },
+    {
+      "id": "r5_034",
+      "part": 5,
+      "passage": "The company ___ its employees to work overtime last week.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "ask", "correct": false },
+            { "text": "asked", "correct": true },
+            { "text": "asking", "correct": false },
+            { "text": "is asked", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The company asked its employees to work overtime last week.",
+      "correct_answer": 1,
+      "explanation": "Last week → quá khứ. Ask + someone + to do something",
+      "difficulty": "medium",
+      "grammar_point": "infinitive_after_ask",
+      "vocabulary": ["company", "employees", "overtime"]
+    },
+    {
+      "id": "r5_035",
+      "part": 5,
+      "passage": "She is looking ___ a new job opportunity.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "at", "correct": false },
+            { "text": "for", "correct": true },
+            { "text": "to", "correct": false },
+            { "text": "after", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "She is looking for a new job opportunity.",
+      "correct_answer": 1,
+      "explanation": "Look for + tìm kiếm (cụm cố định)",
+      "difficulty": "easy",
+      "grammar_point": "phrasal_verbs",
+      "vocabulary": ["looking for", "job opportunity"]
+    },
+    {
+      "id": "r5_036",
+      "part": 5,
+      "passage": "The package ___ delivered this morning.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "is", "correct": true },
+            { "text": "are", "correct": false },
+            { "text": "was", "correct": false },
+            { "text": "were", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The package was delivered this morning.",
+      "correct_answer": 2,
+      "explanation": "Package (số ít) + bị động quá khứ → was delivered",
+      "difficulty": "medium",
+      "grammar_point": "passive_voice_past",
+      "vocabulary": ["package", "delivered"]
+    },
+    {
+      "id": "r5_037",
+      "part": 5,
+      "passage": "___ information you provided was very helpful.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "A", "correct": false },
+            { "text": "An", "correct": false },
+            { "text": "The", "correct": true },
+            { "text": "No article", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The information you provided was very helpful.",
+      "correct_answer": 2,
+      "explanation": "Information được xác định → the",
+      "difficulty": "easy",
+      "grammar_point": "articles",
+      "vocabulary": ["information", "helpful"]
+    },
+    {
+      "id": "r5_038",
+      "part": 5,
+      "passage": "By the time we arrived, the meeting ___ already.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "start", "correct": false },
+            { "text": "started", "correct": false },
+            { "text": "has started", "correct": false },
+            { "text": "had started", "correct": true }
+          ]
+        }
+      ],
+      "full_passage": "By the time we arrived, the meeting had already started.",
+      "correct_answer": 3,
+      "explanation": "By the time + quá khứ → Past Perfect (had started)",
+      "difficulty": "hard",
+      "grammar_point": "past_perfect",
+      "vocabulary": ["arrived", "meeting", "started"]
+    },
+    {
+      "id": "r5_039",
+      "part": 5,
+      "passage": "I prefer ___ emails rather than making phone calls.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "send", "correct": false },
+            { "text": "sending", "correct": true },
+            { "text": "to send", "correct": false },
+            { "text": "sent", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "I prefer sending emails rather than making phone calls.",
+      "correct_answer": 1,
+      "explanation": "Prefer + V-ing",
+      "difficulty": "medium",
+      "grammar_point": "verb_patterns",
+      "vocabulary": ["prefer", "emails", "phone calls"]
+    },
+    {
+      "id": "r5_040",
+      "part": 5,
+      "passage": "The results of the survey ___ next Monday.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "announce", "correct": false },
+            { "text": "announces", "correct": false },
+            { "text": "will announce", "correct": false },
+            { "text": "will be announced", "correct": true }
+          ]
+        }
+      ],
+      "full_passage": "The results of the survey will be announced next Monday.",
+      "correct_answer": 3,
+      "explanation": "Results (object) + tương lai bị động → will be announced",
+      "difficulty": "medium",
+      "grammar_point": "passive_voice_future",
+      "vocabulary": ["results", "survey", "announced"]
+    },
+    {
+      "id": "r5_041",
+      "part": 5,
+      "passage": "The deadline for the project ___ next Friday.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "is", "correct": true },
+            { "text": "are", "correct": false },
+            { "text": "was", "correct": false },
+            { "text": "were", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The deadline for the project is next Friday.",
+      "correct_answer": 0,
+      "explanation": "Deadline (số ít) → is",
+      "difficulty": "easy",
+      "grammar_point": "subject_verb_agreement",
+      "vocabulary": ["deadline", "project", "Friday"]
+    },
+    {
+      "id": "r5_042",
+      "part": 5,
+      "passage": "Please ___ the attached file before the meeting.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "review", "correct": true },
+            { "text": "reviews", "correct": false },
+            { "text": "reviewing", "correct": false },
+            { "text": "reviewed", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "Please review the attached file before the meeting.",
+      "correct_answer": 0,
+      "explanation": "Please + động từ nguyên mẫu (imperative) → review",
+      "difficulty": "easy",
+      "grammar_point": "imperative",
+      "vocabulary": ["review", "attached file", "meeting"]
+    },
+    {
+      "id": "r5_043",
+      "part": 5,
+      "passage": "The company ___ in business since 1995.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "is", "correct": false },
+            { "text": "was", "correct": false },
+            { "text": "has been", "correct": true },
+            { "text": "had been", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "The company has been in business since 1995.",
+      "correct_answer": 2,
+      "explanation": "Since 1995 (từ quá khứ đến hiện tại) → Present Perfect: has been",
+      "difficulty": "medium",
+      "grammar_point": "present_perfect",
+      "vocabulary": ["company", "business", "since"]
+    },
+    {
+      "id": "r5_044",
+      "part": 5,
+      "passage": "She speaks English ___ than her colleague.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "good", "correct": false },
+            { "text": "well", "correct": true },
+            { "text": "better", "correct": false },
+            { "text": "best", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "She speaks English better than her colleague.",
+      "correct_answer": 2,
+      "explanation": "So sánh hơn: well → better",
+      "difficulty": "easy",
+      "grammar_point": "comparatives",
+      "vocabulary": ["speaks", "English", "colleague"]
+    },
+    {
+      "id": "r5_045",
+      "part": 5,
+      "passage": "I ___ the report by the end of the day.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "complete", "correct": false },
+            { "text": "will complete", "correct": true },
+            { "text": "completed", "correct": false },
+            { "text": "have completed", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "I will complete the report by the end of the day.",
+      "correct_answer": 1,
+      "explanation": "By the end of the day (tương lai) → will complete",
+      "difficulty": "medium",
+      "grammar_point": "future_simple",
+      "vocabulary": ["complete", "report", "end of day"]
+    },
+    {
+      "id": "r5_046",
+      "part": 5,
+      "passage": "The meeting was ___ because the manager was sick.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "cancel", "correct": false },
+            { "text": "cancels", "correct": false },
+            { "text": "canceling", "correct": false },
+            { "text": "canceled", "correct": true }
+          ]
+        }
+      ],
+      "full_passage": "The meeting was canceled because the manager was sick.",
+      "correct_answer": 3,
+      "explanation": "Bị động quá khứ: was + V3 (canceled)",
+      "difficulty": "medium",
+      "grammar_point": "passive_voice_past",
+      "vocabulary": ["meeting", "canceled", "manager", "sick"]
+    },
+    {
+      "id": "r5_047",
+      "part": 5,
+      "passage": "He is the ___ engineer in our department.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "skill", "correct": false },
+            { "text": "skillful", "correct": false },
+            { "text": "most skillful", "correct": false },
+            { "text": "skillfullest", "correct": false },
+            { "text": "most skilled", "correct": true }
+          ]
+        }
+      ],
+      "full_passage": "He is the most skilled engineer in our department.",
+      "correct_answer": 4,
+      "explanation": "Superlative: most + adjective (3+ syllables) → most skilled",
+      "difficulty": "medium",
+      "grammar_point": "superlatives",
+      "vocabulary": ["engineer", "department", "skilled"]
+    },
+    {
+      "id": "r5_048",
+      "part": 5,
+      "passage": "___ you need any help, please ask me.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "If", "correct": true },
+            { "text": "When", "correct": false },
+            { "text": "While", "correct": false },
+            { "text": "Because", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "If you need any help, please ask me.",
+      "correct_answer": 0,
+      "explanation": "If + điều kiện (nếu bạn cần giúp đỡ)",
+      "difficulty": "easy",
+      "grammar_point": "conditionals_type1",
+      "vocabulary": ["need", "help", "ask"]
+    },
+    {
+      "id": "r5_049",
+      "part": 5,
+      "passage": "The presentation ___ by the marketing team tomorrow.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "give", "correct": false },
+            { "text": "gives", "correct": false },
+            { "text": "will give", "correct": false },
+            { "text": "will be given", "correct": true }
+          ]
+        }
+      ],
+      "full_passage": "The presentation will be given by the marketing team tomorrow.",
+      "correct_answer": 3,
+      "explanation": "Presentation (object) + tương lai bị động → will be given",
+      "difficulty": "medium",
+      "grammar_point": "passive_voice_future",
+      "vocabulary": ["presentation", "marketing team", "tomorrow"]
+    },
+    {
+      "id": "r5_050",
+      "part": 5,
+      "passage": "I have ___ appointment with the doctor at 3 PM.",
+      "blanks": [
+        {
+          "position": 1,
+          "options": [
+            { "text": "a", "correct": true },
+            { "text": "an", "correct": false },
+            { "text": "the", "correct": false },
+            { "text": "no article", "correct": false }
+          ]
+        }
+      ],
+      "full_passage": "I have an appointment with the doctor at 3 PM.",
+      "correct_answer": 1,
+      "explanation": "Appointment bắt đầu bằng âm nguyên → an",
+      "difficulty": "easy",
+      "grammar_point": "articles",
+      "vocabulary": ["appointment", "doctor", "3 PM"]
+    }
+  ]
+}
+

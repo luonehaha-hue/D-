@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "version": "1.0",
+    "total_tests": 3,
+    "source": "ETS TOEIC Practice Materials"
+  },
+  "tests": [
+    {
+      "id": "diagnostic_001",
+      "name": "Bài Test Đánh Giá Ban Đầu",
+      "name_vi": "Bài test đánh giá trình độ ban đầu",
+      "description": "Bài test 60 phút để kiểm tra trình độ hiện tại. Gồm 40 câu Listening và 60 câu Reading.",
+      "description_vi": "Bài test 60 phút để kiểm tra trình độ hiện tại. Gồm 40 câu Listening và 60 câu Reading.",
+      "type": "diagnostic",
+      "duration_minutes": 60,
+      "sections": [
+        {
+          "name": "Listening",
+          "duration_minutes": 30,
+          "question_count": 40,
+          "question_ids": ["l1_001", "l1_002", "l1_003", "l2_001", "l2_002", "l2_003", "l2_004", "l2_005", "l2_006", "l2_007", "l2_008", "l2_009", "l2_010", "l2_011", "l2_012", "l2_013", "l2_014", "l2_015", "l2_016", "l2_017", "l2_018", "l2_019", "l2_020", "l2_021", "l2_022", "l2_023", "l2_024", "l2_025", "l2_026", "l2_027", "l2_028", "l2_029", "l2_030", "l2_031", "l2_032", "l2_033", "l2_034", "l2_035", "l2_036", "l2_037"]
+        },
+        {
+          "name": "Reading",
+          "duration_minutes": 30,
+          "question_count": 60,
+          "question_ids": ["r5_001", "r5_002", "r5_003", "r5_004", "r5_005", "r5_006", "r5_007", "r5_008", "r5_009", "r5_010", "r5_011", "r5_012", "r5_013", "r5_014", "r5_015", "r5_016", "r5_017", "r5_018", "r5_019", "r5_020", "r5_021", "r5_022", "r5_023", "r5_024", "r5_025", "r5_026", "r5_027", "r5_028", "r5_029", "r5_030", "r5_031", "r5_032", "r5_033", "r5_034", "r5_035", "r5_036", "r5_037", "r5_038", "r5_039", "r5_040", "r5_041", "r5_042", "r5_043", "r5_044", "r5_045", "r5_046", "r5_047", "r5_048", "r5_049", "r5_050", "r6_001", "r6_002", "r6_003", "r6_004", "r6_005", "r6_006", "r6_007", "r6_008", "r6_009", "r6_010"]
+        }
+      ],
+      "target_score": null,
+      "passing_score": null,
+      "show_review": true,
+      "randomize_questions": false
+    },
+    {
+      "id": "mini_listening_001",
+      "name": "Mini Test - Listening Part 2",
+      "name_vi": "Bài test nhỏ - Listening Part 2",
+      "description": "30 câu hỏi Part 2 (Q&A) trong 25 phút.",
+      "description_vi": "30 câu hỏi Part 2 (Q&A) trong 25 phút.",
+      "type": "mini",
+      "duration_minutes": 25,
+      "sections": [
+        {
+          "name": "Listening Part 2",
+          "duration_minutes": 25,
+          "question_count": 30,
+          "question_ids": ["l2_001", "l2_002", "l2_003", "l2_004", "l2_005", "l2_006", "l2_007", "l2_008", "l2_009", "l2_010", "l2_011", "l2_012", "l2_013", "l2_014", "l2_015", "l2_016", "l2_017", "l2_018", "l2_019", "l2_020", "l2_021", "l2_022", "l2_023", "l2_024", "l2_025", "l2_026", "l2_027", "l2_028", "l2_029", "l2_030"]
+        }
+      ],
+      "target_score": 21,
+      "passing_score": 70,
+      "show_review": true,
+      "randomize_questions": true
+    },
+    {
+      "id": "mini_reading_001",
+      "name": "Mini Test - Reading Part 5 & 6",
+      "name_vi": "Bài test nhỏ - Reading Part 5 & 6",
+      "description": "46 câu hỏi Part 5 & 6 trong 50 phút.",
+      "description_vi": "46 câu hỏi Part 5 & 6 trong 50 phút.",
+      "type": "mini",
+      "duration_minutes": 50,
+      "sections": [
+        {
+          "name": "Reading Part 5",
+          "duration_minutes": 25,
+          "question_count": 30,
+          "question_ids": ["r5_001", "r5_002", "r5_003", "r5_004", "r5_005", "r5_006", "r5_007", "r5_008", "r5_009", "r5_010", "r5_011", "r5_012", "r5_013", "r5_014", "r5_015", "r5_016", "r5_017", "r5_018", "r5_019", "r5_020", "r5_021", "r5_022", "r5_023", "r5_024", "r5_025", "r5_026", "r5_027", "r5_028", "r5_029", "r5_030"]
+        },
+        {
+          "name": "Reading Part 6",
+          "duration_minutes": 25,
+          "question_count": 16,
+          "question_ids": ["r6_001", "r6_002", "r6_003", "r6_004", "r6_005", "r6_006", "r6_007", "r6_008", "r6_009", "r6_010", "r6_011", "r6_012", "r6_013", "r6_014", "r6_015", "r6_016"]
+        }
+      ],
+      "target_score": 32,
+      "passing_score": 70,
+      "show_review": true,
+      "randomize_questions": true
+    }
+  ]
+}
